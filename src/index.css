@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Lora", Georgia, serif;
+  --font-display: "Lora", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-sage-50: #f0f6ff;
+  --color-sage-100: #e0f2fe;
+  --color-sage-400: #3b82f6;
+  --color-sage-500: #0f62fe; /* Dynamic High-Precision Blue */
+  --color-sage-600: #0043ce; /* Rich deep royal hover */
+  --color-sage-700: #002d9c; /* Extreme focus dark blue */
+  
+  --color-linen-50: #f8fafc;  /* Pristine cool-slate white background */
+  --color-linen-100: #f1f5f9; /* Cool premium slate-gray */
+  --color-linen-200: #e2e8f0; /* Ultra-clean light slate border */
+  --color-linen-300: #cbd5e1; /* Mid cool gray */
+  --color-linen-400: #94a3b8; /* Muted accent gray */
+  
+  --color-forest-500: #64748b; /* Sleek slate body text secondary */
+  --color-forest-800: #1e293b; /* Rich charcoal text for comfortable reading */
+  --color-forest-900: #0f172a; /* Sophisticated deep slate-navy header text */
+  --color-forest-950: #030712; /* Ultra-deep obsidian/midnight footer background */
+  
+  --color-sand-500: #0f62fe;  /* Map sand-500 to dynamic blue to maintain styling consistency */
+}
+
+@layer base {
+  body {
+    @apply bg-linen-50 text-forest-800 font-sans antialiased selection:bg-sage-500 selection:text-linen-50;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0f62fe;
+}
